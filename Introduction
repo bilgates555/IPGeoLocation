@@ -1,0 +1,4 @@
+# IPGeoLocation
+Find IP address information in Kali Linux
+IPGeoLocation is a free and open-source tool written in Python available on GitHub which is used to find information about the IP address on your Kali Linux operating system. It is used to retrieve IP Geolocation information. The tool is powered by the IP-API, which is an API used to retrieve information about IP Geolocation.
+This tool is written in python, so you must have python3, termcolor, colorama modules installed in your system in order to use the tool.  This tool selects a random proxy on the new line and the IP geolocation maps that IP using Google Map. You can export CSV, XML, and txt format
